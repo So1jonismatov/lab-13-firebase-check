@@ -15,4 +15,4 @@ Note: with Flutter 3.50 the newer `firebase_core_web` no longer brings in `flutt
 ## Screenshots (`screenshots/`)
 
 - `app_running_web.png`: the app after `Firebase.initializeApp`, showing "Firebase connected" and the project id.
-- `firebase_console_your_apps.png`: Firebase console, Project settings → Your apps, signed in with my own account (taken by me).
+- `firebase_console_your_apps.jpg`: Firebase console, Project lab13 → Project settings → Your apps (android + web apps), signed in with my own account (shown in the account tooltip).
